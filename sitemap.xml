@@ -85,13 +85,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aimodelcalc.com/guides/gpt-4o-vs-claude-sonnet.html</loc>
+    <loc>https://aimodelcalc.com/guides/gpt-6-vs-claude-sonnet.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://aimodelcalc.com/guides/gemini-vs-gpt4o-cost.html</loc>
+    <loc>https://aimodelcalc.com/guides/gemini-vs-gpt-6-cost.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -119,6 +119,13 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://aimodelcalc.com/guides/pricing-changelog.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
