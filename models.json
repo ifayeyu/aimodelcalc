@@ -1,9 +1,9 @@
 {
   "_comment": "SINGLE SOURCE OF TRUTH for all AI model pricing on aimodelcalc.com. Edit prices/models HERE ONLY, then run: python3 scripts/generate.py  — it rewrites the auto-generated regions (marked GEN:... in the HTML) across the site. Prose/worked-examples in guides are still hand-written; see scripts/README.md.",
   "site": {
-    "last_checked": "2026-11-07",
-    "next_check": "2026-12-01",
-    "default_calc_model": "gpt61sol",
+    "last_checked": "2026-12-27",
+    "next_check": "2027-01-15",
+    "default_calc_model": "gpt62sol",
     "sources": {
       "OpenAI": "https://developers.openai.com/api/docs/pricing",
       "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -42,11 +42,11 @@
   ],
   "models": [
     {
-      "id": "gpt6astra",
-      "name": "GPT-6 Astra",
+      "id": "gpt63astra",
+      "name": "GPT-6.3 Astra",
       "provider": "openai",
-      "input": 10.0,
-      "output": 50.0,
+      "input": 8.0,
+      "output": 40.0,
       "context": "1M",
       "speed": 3,
       "best": "Frontier reasoning & agents",
@@ -58,8 +58,8 @@
       "cheapest_color": ""
     },
     {
-      "id": "gpt61sol",
-      "name": "GPT-6.1 Sol",
+      "id": "gpt62sol",
+      "name": "GPT-6.2 Sol",
       "provider": "openai",
       "input": 2.0,
       "output": 10.0,
@@ -106,6 +106,22 @@
       "cheapest_color": "green"
     },
     {
+      "id": "gpt6astra",
+      "name": "GPT-6 Astra",
+      "provider": "openai",
+      "input": 10.0,
+      "output": 50.0,
+      "context": "1M",
+      "speed": 3,
+      "best": "Previous flagship",
+      "tier": "premium",
+      "legacy": true,
+      "in_calculator": true,
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
+    },
+    {
       "id": "gpt4o",
       "name": "GPT-4o",
       "provider": "openai",
@@ -138,11 +154,11 @@
       "cheapest_color": "green"
     },
     {
-      "id": "fable51",
-      "name": "Claude Fable 5.1",
+      "id": "fable52",
+      "name": "Claude Fable 5.2",
       "provider": "anthropic",
-      "input": 10.0,
-      "output": 50.0,
+      "input": 8.0,
+      "output": 40.0,
       "context": "1M",
       "speed": 2,
       "best": "Demanding long-horizon reasoning",
@@ -154,8 +170,8 @@
       "cheapest_color": ""
     },
     {
-      "id": "opus55",
-      "name": "Claude Opus 5.5",
+      "id": "opus56",
+      "name": "Claude Opus 5.6",
       "provider": "anthropic",
       "input": 4.0,
       "output": 20.0,
@@ -170,8 +186,8 @@
       "cheapest_color": ""
     },
     {
-      "id": "sonnet55",
-      "name": "Claude Sonnet 5.5",
+      "id": "sonnet56",
+      "name": "Claude Sonnet 5.6",
       "provider": "anthropic",
       "input": 2.0,
       "output": 10.0,
@@ -202,14 +218,14 @@
       "cheapest_color": "green"
     },
     {
-      "id": "opus5",
-      "name": "Claude Opus 5",
+      "id": "fable51",
+      "name": "Claude Fable 5.1",
       "provider": "anthropic",
-      "input": 5.0,
-      "output": 25.0,
+      "input": 10.0,
+      "output": 50.0,
       "context": "1M",
-      "speed": 3,
-      "best": "Most capable, complex reasoning",
+      "speed": 2,
+      "best": "Previous top model",
       "tier": "premium",
       "legacy": true,
       "in_calculator": true,
@@ -218,14 +234,30 @@
       "cheapest_color": ""
     },
     {
-      "id": "sonnet5",
-      "name": "Claude Sonnet 5",
+      "id": "opus55",
+      "name": "Claude Opus 5.5",
+      "provider": "anthropic",
+      "input": 4.0,
+      "output": 20.0,
+      "context": "1M",
+      "speed": 3,
+      "best": "Previous Opus",
+      "tier": "premium",
+      "legacy": true,
+      "in_calculator": true,
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
+    },
+    {
+      "id": "sonnet55",
+      "name": "Claude Sonnet 5.5",
       "provider": "anthropic",
       "input": 2.0,
       "output": 10.0,
       "context": "1M",
       "speed": 4,
-      "best": "Coding, analysis, agents",
+      "best": "Previous Sonnet",
       "tier": "flagship",
       "legacy": true,
       "in_calculator": true,
@@ -250,36 +282,68 @@
       "cheapest_color": ""
     },
     {
-      "id": "gemini4argon",
-      "name": "Gemini 4 Argon",
+      "id": "gemini4carbon",
+      "name": "Gemini 4 Carbon",
       "provider": "google",
-      "input": 2.0,
-      "output": 10.0,
+      "input": 4.0,
+      "output": 20.0,
       "context": "1M",
       "speed": 3,
-      "best": "Flagship reasoning (promo to Nov 30)",
+      "best": "Google's most capable reasoning",
+      "tier": "premium",
+      "legacy": false,
+      "in_calculator": true,
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
+    },
+    {
+      "id": "gemini4neon",
+      "name": "Gemini 4 Neon",
+      "provider": "google",
+      "input": 3.0,
+      "output": 15.0,
+      "context": "1M",
+      "speed": 4,
+      "best": "Frontier quality, faster",
       "tier": "flagship",
       "legacy": false,
       "in_calculator": true,
       "in_cheapest": true,
-      "cheapest_badge": "Premium multimodal",
+      "cheapest_badge": "Fast flagship",
       "cheapest_color": "amber"
+    },
+    {
+      "id": "gemini4hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "google",
+      "input": 1.5,
+      "output": 7.5,
+      "context": "1M",
+      "speed": 5,
+      "best": "Everyday coding & agents",
+      "tier": "mid",
+      "legacy": false,
+      "in_calculator": true,
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
     },
     {
       "id": "gemini38flash",
       "name": "Gemini 3.8 Flash",
       "provider": "google",
-      "input": 0.75,
-      "output": 3.75,
+      "input": 1.5,
+      "output": 7.5,
       "context": "1M",
       "speed": 5,
-      "best": "Fast frontier + grounding",
+      "best": "Agents & long tasks (rate from Jan 1, 2027)",
       "tier": "mid",
       "legacy": false,
       "in_calculator": true,
-      "in_cheapest": true,
-      "cheapest_badge": "Fast frontier",
-      "cheapest_color": "green"
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
     },
     {
       "id": "gemini31pro",
@@ -314,20 +378,20 @@
       "cheapest_color": "green"
     },
     {
-      "id": "gemini25pro",
-      "name": "Gemini 2.5 Pro",
+      "id": "gemini31flashlite",
+      "name": "Gemini 3.1 Flash-Lite",
       "provider": "google",
-      "input": 1.25,
-      "output": 10.0,
+      "input": 0.25,
+      "output": 1.5,
       "context": "1M",
-      "speed": 3,
-      "best": "Reasoning, large context",
-      "tier": "mid",
+      "speed": 5,
+      "best": "Cheapest Gemini text model",
+      "tier": "budget",
       "legacy": false,
       "in_calculator": true,
       "in_cheapest": true,
-      "cheapest_badge": "Reasoning",
-      "cheapest_color": "amber"
+      "cheapest_badge": "Cheapest Gemini",
+      "cheapest_color": "green"
     },
     {
       "id": "deepseekflash",
@@ -362,20 +426,20 @@
       "cheapest_color": ""
     },
     {
-      "id": "qwen38max",
-      "name": "Qwen3.8-Max",
+      "id": "qwen4max",
+      "name": "Qwen4-Max",
       "provider": "qwen",
-      "input": 2.0,
-      "output": 6.0,
+      "input": 1.5,
+      "output": 4.5,
       "context": "1M",
       "speed": 3,
       "best": "Alibaba flagship, low output cost",
       "tier": "flagship",
       "legacy": false,
       "in_calculator": true,
-      "in_cheapest": false,
-      "cheapest_badge": "",
-      "cheapest_color": ""
+      "in_cheapest": true,
+      "cheapest_badge": "Cheap flagship",
+      "cheapest_color": "amber"
     },
     {
       "id": "qwen38flash",
@@ -392,6 +456,22 @@
       "in_cheapest": true,
       "cheapest_badge": "Cheapest output",
       "cheapest_color": "green"
+    },
+    {
+      "id": "qwen38max",
+      "name": "Qwen3.8-Max",
+      "provider": "qwen",
+      "input": 2.0,
+      "output": 6.0,
+      "context": "1M",
+      "speed": 3,
+      "best": "Previous Qwen flagship",
+      "tier": "flagship",
+      "legacy": true,
+      "in_calculator": true,
+      "in_cheapest": false,
+      "cheapest_badge": "",
+      "cheapest_color": ""
     }
   ]
 }

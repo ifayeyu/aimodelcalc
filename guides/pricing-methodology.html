@@ -70,7 +70,7 @@
     .footer-links a:hover { text-decoration: underline; }
     .footer-copy { font-size: 12px; color: var(--muted); line-height: 1.8; }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How We Source and Verify AI API Pricing Data","description":"Our methodology for sourcing, verifying, and updating AI API pricing data across OpenAI, Anthropic, Google, and other providers.","url":"https://aimodelcalc.com/guides/pricing-methodology.html","datePublished":"2026-05-07","dateModified":"2026-11-05","author":{"@type":"Person","name":"Gia Gray","url":"https://aimodelcalc.com/about.html"},"publisher":{"@type":"Organization","name":"AIModelCalc","url":"https://aimodelcalc.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://aimodelcalc.com/guides/pricing-methodology.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How We Source and Verify AI API Pricing Data","description":"Our methodology for sourcing, verifying, and updating AI API pricing data across OpenAI, Anthropic, Google, and other providers.","url":"https://aimodelcalc.com/guides/pricing-methodology.html","datePublished":"2026-05-07","dateModified":"2026-12-27","author":{"@type":"Person","name":"Gia Gray","url":"https://aimodelcalc.com/about.html"},"publisher":{"@type":"Organization","name":"AIModelCalc","url":"https://aimodelcalc.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://aimodelcalc.com/guides/pricing-methodology.html"}}</script>
 </head>
 <body>
 
@@ -91,44 +91,43 @@
 
 <div class="wrap">
   <div class="article-card">
-    <span class="updated-badge">Last updated: November 2026</span>
+    <span class="updated-badge">Last updated: December 27, 2026</span>
 
     <h2>Data Sources</h2>
-    <p>Every price in the AIModelCalc calculator is sourced directly from the official pricing documentation of each provider. We do not use automated scrapers or third-party price aggregators as primary sources, because those introduce a lag and an additional point of failure.</p>
+    <p>Every price in the AIModelCalc calculator comes from the provider's own official pricing page. We don't use automated scrapers or third-party price aggregators as primary sources, because those add lag and another point of failure. If a provider's page can't be loaded, we check its official documentation in another language or format (for example, DeepSeek's Chinese-language page) rather than relying on a reseller.</p>
 
     <table>
       <thead>
         <tr><th>Provider</th><th>Primary Source</th></tr>
       </thead>
       <tbody>
-        <tr><td>OpenAI</td><td>platform.openai.com/docs/pricing</td></tr>
-        <tr><td>Anthropic</td><td>anthropic.com/api/pricing</td></tr>
-        <tr><td>Google</td><td>ai.google.dev/pricing</td></tr>
-        <tr><td>Meta (Llama)</td><td>Via Together AI, Replicate, Fireworks AI pricing pages</td></tr>
-        <tr><td>Mistral AI</td><td>mistral.ai/pricing</td></tr>
-        <tr><td>xAI</td><td>x.ai/api/pricing</td></tr>
-        <tr><td>Cohere</td><td>cohere.com/pricing</td></tr>
+        <tr><td>OpenAI</td><td><a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">developers.openai.com/api/docs/pricing</a></td></tr>
+        <tr><td>Anthropic</td><td><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="nofollow">platform.claude.com/docs/en/about-claude/pricing</a></td></tr>
+        <tr><td>Google</td><td><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="nofollow">ai.google.dev/gemini-api/docs/pricing</a></td></tr>
+        <tr><td>DeepSeek</td><td><a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">api-docs.deepseek.com/quick_start/pricing</a></td></tr>
+        <tr><td>Alibaba (Qwen)</td><td><a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" rel="nofollow">alibabacloud.com/help/en/model-studio/model-pricing</a></td></tr>
       </tbody>
     </table>
 
-    <p>For open-source models like Llama, there is no single canonical price because different inference providers charge different rates. We use a representative mid-market rate from the major inference hosts and note this in the calculator.</p>
+    <p>We show standard pay-as-you-go rates. Where a provider charges more for very long prompts, we show the lower, standard tier (OpenAI prompts up to 272K tokens, Gemini 3.1 Pro up to 200K, Claude Haiku 5.5 up to 100K). DeepSeek prices by time of day, and we show its peak-hour rate so estimates aren't too low; off-peak is half price. Qwen prices are Alibaba's international (Singapore) rates. When a promotional price is about to end, we show the price that applies after it ends and mention the promotion in the guides.</p>
 
     <h2>How We Handle Caching Discounts</h2>
-    <p>Several providers offer prompt caching — where repeated portions of a prompt (like system instructions) can be cached and reused at a reduced per-token cost. The discount structure varies significantly by provider:</p>
+    <p>Most providers offer prompt caching, where repeated parts of a prompt (like system instructions or a long document) are billed at a reduced rate on later requests. On current models a cache read costs roughly 2.5–10% of the normal input price:</p>
     <ul>
-      <li><strong>Anthropic (Claude):</strong> Cache reads are priced at 10% of the standard input token rate</li>
-      <li><strong>OpenAI:</strong> Cache reads are priced at 50% of the standard input token rate</li>
-      <li><strong>Google Gemini:</strong> Context caching has a separate pricing tier with storage costs per hour</li>
+      <li><strong>Anthropic (Claude):</strong> 5% on Opus 5.6 and Sonnet 5.6, 2.5% on Fable 5.2, and 10% on Haiku 5.5. Cache writes are billed at a premium.</li>
+      <li><strong>OpenAI:</strong> 5% on the GPT-6 line. Cache writes (30-minute and 12-hour) are billed separately.</li>
+      <li><strong>Google Gemini:</strong> discounted cache reads, plus an hourly storage charge for explicit context caches. From January 12, 2027, cache writes on Gemini 4 models cost 1.25× the base input rate.</li>
     </ul>
-    <p>The AIModelCalc calculator includes a caching toggle that applies provider-appropriate cache discounts. The cache savings shown assume a cache hit rate of 100% on cached tokens — real-world hit rates will vary depending on how consistent your prompts are. Use the caching estimate as an upper bound on potential savings.</p>
+    <p>The calculator's "Cached Input %" field prices cached tokens at 10% of each model's base input rate. That matches or slightly overstates the real cache-read price for most current models, so treat the result as a conservative estimate. It also assumes every cached token is a cache hit and doesn't add cache-write charges, so real-world savings depend on how consistent your prompts are.</p>
 
     <h2>What Our Calculator Does Not Include</h2>
     <p>There are parts of AI API costs that our calculator doesn't model, either because they're too variable or because the data isn't publicly available:</p>
     <ul>
       <li><strong>Enterprise volume discounts.</strong> Most providers offer negotiated pricing at high volumes. We don't have visibility into those rates and don't attempt to model them.</li>
-      <li><strong>Free tier usage.</strong> Several providers offer free monthly credits. Our estimates assume you've exhausted any free tier.</li>
-      <li><strong>Batch processing discounts.</strong> OpenAI's Batch API offers a 50% discount on requests that don't require real-time responses. Google and Anthropic have similar offerings. We note this where relevant but don't build it into the default calculation.</li>
-      <li><strong>Storage costs for context caching.</strong> Google charges separately for cached context storage per hour. For short-duration workloads this is negligible; for long-running context it can add up.</li>
+      <li><strong>Free tier usage.</strong> Several providers offer free monthly credits. Our estimates assume you've used up any free tier.</li>
+      <li><strong>Batch, Flex and background discounts.</strong> OpenAI, Anthropic and Google all offer about 50% off for work that doesn't need an immediate answer. We mention these in the guides but don't apply them in the calculator.</li>
+      <li><strong>Long-context premiums and regional surcharges.</strong> Very long prompts and data-residency or US-only processing options cost more on some models.</li>
+      <li><strong>Thinking tokens you can't see.</strong> Reasoning models bill internal "thinking" tokens at the output rate. Add them to your output estimate if your workload uses heavy reasoning.</li>
       <li><strong>Egress and infrastructure costs.</strong> Our calculator covers API token costs only — not the compute, network, or storage costs of running your application.</li>
     </ul>
 
@@ -137,16 +136,17 @@
     </div>
 
     <h2>Update Frequency</h2>
-    <p>We monitor provider pricing pages and developer communications for changes. AI pricing is volatile — providers change rates, deprecate models, and introduce new pricing tiers frequently. Our typical update timeline:</p>
+    <p>AIModelCalc is maintained by one person, and every update is checked by hand. Here's how that works in practice:</p>
     <ul>
-      <li><strong>Major pricing changes:</strong> Updated within 24–48 hours of official announcement</li>
-      <li><strong>New model launches:</strong> Added after stable pricing is confirmed (not during preview periods with unclear pricing)</li>
-      <li><strong>Model deprecations:</strong> Kept in the calculator with a deprecation note until the model is no longer accessible via API</li>
-      <li><strong>Corrections from readers:</strong> Addressed within 24 hours, typically faster</li>
+      <li><strong>Scheduled checks:</strong> every provider's pricing page is re-checked at least once a month, and the date on the homepage badge shows the month of the most recent full check.</li>
+      <li><strong>Big announcements:</strong> major price changes and new flagship models are usually added within a few days of the official announcement.</li>
+      <li><strong>New model launches:</strong> added once the provider publishes stable API pricing (not during previews with unclear pricing).</li>
+      <li><strong>Deprecations:</strong> older models are marked "legacy" while they're still callable, and removed once the provider retires them or drops them from its pricing page.</li>
+      <li><strong>Corrections from readers:</strong> reviewed as soon as possible, usually within a couple of days.</li>
     </ul>
 
     <h2>Reporting Errors</h2>
-    <p>If you spot a pricing error — whether a stale rate, a wrong per-million figure, or a missing model — please report it through our <a href="/contact.html">contact page</a>. Include a link to the provider's official pricing page showing the correct rate. We update quickly and appreciate the help keeping this accurate.</p>
+    <p>If you spot a pricing error — whether a stale rate, a wrong per-million figure, or a missing model — please report it through our <a href="/contact.html">contact page</a>. Include a link to the provider's official pricing page showing the correct rate. We appreciate the help keeping this accurate.</p>
 
   </div>
 </div>

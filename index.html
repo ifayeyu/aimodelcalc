@@ -15,12 +15,12 @@
   <meta name="description" content="Free AI API cost calculator. Compare pricing for GPT-6, Claude, Gemini, DeepSeek and Qwen, count prompt tokens, and estimate your monthly AI bill.">
   <link rel="canonical" href="https://aimodelcalc.com/">
   <meta property="og:title" content="AI API Cost Calculator — Compare GPT-6, Claude & Gemini Pricing">
-  <meta property="og:description" content="Free AI model cost calculator. Compare API pricing for GPT-6, Claude 5.5, Gemini 4, DeepSeek and Qwen models. Calculate your real monthly AI bill instantly.">
+  <meta property="og:description" content="Free AI model cost calculator. Compare API pricing for GPT-6, Claude 5.6, Gemini 4, DeepSeek and Qwen models. Calculate your real monthly AI bill instantly.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aimodelcalc.com/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="AI API Cost Calculator — Compare GPT-6, Claude & Gemini Pricing">
-  <meta name="twitter:description" content="Free AI model cost calculator. Compare API pricing for GPT-6, Claude 5.5, Gemini 4, DeepSeek and Qwen models.">
+  <meta name="twitter:description" content="Free AI model cost calculator. Compare API pricing for GPT-6, Claude 5.6, Gemini 4, DeepSeek and Qwen models.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +33,7 @@
       "@type": "WebApplication",
       "name": "AIModelCalc — AI API Cost Calculator",
       "url": "https://aimodelcalc.com",
-      "description": "Free AI API cost calculator — compare GPT-6, Claude Opus 5.5, Claude Sonnet 5.5, Gemini 4 and more. Calculate exact monthly costs by token volume. No signup required.",
+      "description": "Free AI API cost calculator — compare GPT-6, Claude Opus 5.6, Claude Sonnet 5.6, Gemini 4 and more. Calculate exact monthly costs by token volume. No signup required.",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web Browser",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -525,11 +525,11 @@
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-badge"><span class="hero-badge-dot"></span> All pricing updated in November 2026</div>
+  <div class="hero-badge"><span class="hero-badge-dot"></span> All pricing updated in December 2026</div>
   <h1>Compare <em>AI Model Costs</em> Instantly</h1>
   <p>Calculate and compare API pricing across OpenAI GPT-6, Anthropic Claude, Google Gemini, DeepSeek and Alibaba Qwen models. Know your exact AI costs before you build.</p>
   <div class="hero-stats">
-    <div class="hero-stat"><strong><!--GEN:modelcount-->22<!--/GEN:modelcount--></strong><span>Models tracked</span></div>
+    <div class="hero-stat"><strong><!--GEN:modelcount-->27<!--/GEN:modelcount--></strong><span>Models tracked</span></div>
     <div class="hero-stat"><strong><!--GEN:providercount-->5<!--/GEN:providercount--></strong><span>Providers</span></div>
     <div class="hero-stat"><strong>Free</strong><span>No signup needed</span></div>
   </div>
@@ -568,36 +568,41 @@
 <!--GEN:dropdown-->
 
                 <optgroup label="OpenAI">
-                  <option value="gpt6astra">GPT-6 Astra</option>
-                  <option value="gpt61sol" selected>GPT-6.1 Sol</option>
+                  <option value="gpt63astra">GPT-6.3 Astra</option>
+                  <option value="gpt62sol" selected>GPT-6.2 Sol</option>
                   <option value="gpt61terra">GPT-6.1 Terra</option>
                   <option value="gpt6luna">GPT-6 Luna</option>
+                  <option value="gpt6astra">GPT-6 Astra (legacy)</option>
                   <option value="gpt4o">GPT-4o (legacy)</option>
                   <option value="gpt4omini">GPT-4o mini (legacy)</option>
                 </optgroup>
                 <optgroup label="Anthropic">
-                  <option value="fable51">Claude Fable 5.1</option>
-                  <option value="opus55">Claude Opus 5.5</option>
-                  <option value="sonnet55">Claude Sonnet 5.5</option>
+                  <option value="fable52">Claude Fable 5.2</option>
+                  <option value="opus56">Claude Opus 5.6</option>
+                  <option value="sonnet56">Claude Sonnet 5.6</option>
                   <option value="haiku55">Claude Haiku 5.5</option>
-                  <option value="opus5">Claude Opus 5 (legacy)</option>
-                  <option value="sonnet5">Claude Sonnet 5 (legacy)</option>
+                  <option value="fable51">Claude Fable 5.1 (legacy)</option>
+                  <option value="opus55">Claude Opus 5.5 (legacy)</option>
+                  <option value="sonnet55">Claude Sonnet 5.5 (legacy)</option>
                   <option value="haiku45">Claude Haiku 4.5 (legacy)</option>
                 </optgroup>
                 <optgroup label="Google">
-                  <option value="gemini4argon">Gemini 4 Argon</option>
+                  <option value="gemini4carbon">Gemini 4 Carbon</option>
+                  <option value="gemini4neon">Gemini 4 Neon</option>
+                  <option value="gemini4hydrogen">Gemini 4 Hydrogen</option>
                   <option value="gemini38flash">Gemini 3.8 Flash</option>
                   <option value="gemini31pro">Gemini 3.1 Pro (Preview)</option>
                   <option value="gemini35flashlite">Gemini 3.5 Flash-Lite</option>
-                  <option value="gemini25pro">Gemini 2.5 Pro</option>
+                  <option value="gemini31flashlite">Gemini 3.1 Flash-Lite</option>
                 </optgroup>
                 <optgroup label="DeepSeek">
                   <option value="deepseekflash">DeepSeek Flash (V4.1)</option>
                   <option value="deepseekv4pro">DeepSeek V4 Pro</option>
                 </optgroup>
                 <optgroup label="Qwen">
-                  <option value="qwen38max">Qwen3.8-Max</option>
+                  <option value="qwen4max">Qwen4-Max</option>
                   <option value="qwen38flash">Qwen3.8-Flash</option>
+                  <option value="qwen38max">Qwen3.8-Max (legacy)</option>
                 </optgroup>
               <!--/GEN:dropdown-->
               </select>
@@ -859,16 +864,16 @@
   </div>
 
   <!--GEN:support-->
-  <div style="max-width:860px;margin:0 auto 32px;padding:0 24px;">
-    <div style="background:#1c2333;border:1px solid #2d3a52;border-radius:12px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
-      <div>
-        <p style="font-size:15px;font-weight:700;color:#e6edf3;margin:0 0 4px;">☕ Keep AIModelCalc free &amp; up to date</p>
-        <p style="font-size:13px;color:#8b949e;margin:0;line-height:1.6;max-width:520px;">This calculator is free and updated by hand whenever providers change their prices. If it saved you time, a small tip helps cover hosting and keeps it current.</p>
-      </div>
-      <a href="https://ko-fi.com/fayelivia" target="_blank" rel="noopener" style="flex-shrink:0;background:#3c84ff;color:#fff;font-weight:600;font-size:14px;padding:11px 22px;border-radius:999px;text-decoration:none;white-space:nowrap;">Support this site →</a>
+<div style="max-width:860px;margin:0 auto 32px;padding:0 24px;">
+  <div style="background:#1c2333;border:1px solid #2d3a52;border-radius:12px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+    <div>
+      <p style="font-size:15px;font-weight:700;color:#e6edf3;margin:0 0 4px;">☕ Keep AIModelCalc free &amp; up to date</p>
+      <p style="font-size:13px;color:#8b949e;margin:0;line-height:1.6;max-width:520px;">This calculator is free and updated by hand whenever providers change their prices. If it saved you time, a small tip helps cover hosting and keeps it current.</p>
     </div>
+    <a href="https://ko-fi.com/fayelivia" target="_blank" rel="noopener" style="flex-shrink:0;background:#3c84ff;color:#fff;font-weight:600;font-size:14px;padding:11px 22px;border-radius:999px;text-decoration:none;white-space:nowrap;">Support this site →</a>
   </div>
-  <!--/GEN:support-->
+</div>
+<!--/GEN:support-->
 
   <!-- INFO CARDS -->
   <div class="info-grid">
@@ -880,7 +885,7 @@
     <div class="info-card">
       <span class="info-card-icon">🏆</span>
       <h3>Cheapest models in 2026</h3>
-      <p>For high-volume applications, GPT-6 Luna, Claude Haiku 5.5, and Gemini 3.5 Flash-Lite offer the best price-to-performance ratio. For complex reasoning, GPT-6 Astra, Claude Fable 5.1, Claude Opus 5.5, and Gemini 4 Argon lead on quality.</p>
+      <p>For high-volume applications, GPT-6 Luna, Claude Haiku 5.5, Gemini 3.1 Flash-Lite and Qwen3.8-Flash offer the best price-to-performance ratio. For complex reasoning, GPT-6.3 Astra, Claude Fable 5.2, Claude Opus 5.6, and Gemini 4 Carbon lead on quality.</p>
     </div>
     <div class="info-card">
       <span class="info-card-icon">📉</span>
@@ -905,29 +910,29 @@
 
   <details class="acc" style="background:#1c2333;border:1px solid #2d3a52;border-radius:12px;padding:24px 44px;margin-bottom:16px;">
     <summary><h2 style="font-size:22px;font-weight:800;color:#e6edf3;margin:0 0 14px;letter-spacing:-0.3px;">How AI API Pricing Works: A Plain-English Guide</h2></summary>
-    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">AI APIs like GPT-4o, Claude, and Gemini don't charge a flat monthly fee — they charge per token, where a token is roughly 0.75 words (or about 4 characters) of text. This means costs scale directly with how much text you send and receive. Understanding this model is essential for anyone building on top of AI APIs, because costs can range from fractions of a cent for a short query to hundreds of dollars per day for a high-volume production application.</p>
+    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">AI APIs like GPT-6, Claude, and Gemini don't charge a flat monthly fee — they charge per token, where a token is roughly 0.75 words (or about 4 characters) of text. This means costs scale directly with how much text you send and receive. Understanding this model is essential for anyone building on top of AI APIs, because costs can range from fractions of a cent for a short query to hundreds of dollars per day for a high-volume production application.</p>
     <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">Every AI API request has two components: the <strong style="color:#cdd9e5;">prompt (input tokens)</strong> — everything you send to the model, including the system prompt, conversation history, and user message — and the <strong style="color:#cdd9e5;">completion (output tokens)</strong> — the text the model generates in response. Output tokens are almost always more expensive than input tokens, because generating text is computationally more intensive than reading it.</p>
 
     <h3 style="font-size:16px;font-weight:700;color:#cdd9e5;margin:24px 0 10px;">Input vs. Output Tokens: Why the Ratio Matters</h3>
     <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:12px;">The split between input and output tokens in your application dramatically affects your cost per request. Consider two common use cases:</p>
     <ul style="font-size:14px;color:#8b949e;line-height:1.85;margin:0 0 14px 20px;">
-      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Document summarization</strong> — You send a large document (many input tokens) and ask for a short summary (few output tokens). Input-heavy. At GPT-6.1 Sol's pricing of $2/M input vs $10/M output, the low output ratio keeps costs manageable even for long documents.</li>
-      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Content generation</strong> — You send a short prompt but receive a long, detailed response. Output-heavy. The same GPT-6.1 Sol can become significantly more expensive because output is 5× the cost of input.</li>
+      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Document summarization</strong> — You send a large document (many input tokens) and ask for a short summary (few output tokens). Input-heavy. At GPT-6.2 Sol's pricing of $2/M input vs $10/M output, the low output ratio keeps costs manageable even for long documents.</li>
+      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Content generation</strong> — You send a short prompt but receive a long, detailed response. Output-heavy. The same GPT-6.2 Sol can become significantly more expensive because output is 5× the cost of input.</li>
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Chat applications with long history</strong> — Every turn in a multi-turn conversation re-sends the entire conversation history as context. As conversations grow, input token costs compound quickly — a 20-turn conversation can cost 10× more per turn than a fresh one-shot query.</li>
     </ul>
 
     <h3 style="font-size:16px;font-weight:700;color:#cdd9e5;margin:24px 0 10px;">Choosing the Right Model for Your Use Case</h3>
-    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">The most expensive model is rarely the right choice for every task. AI API pricing spans several orders of magnitude — from $0.10/M input models like GPT-6 Luna and Claude Haiku 5.5 to $50/M output tiers on GPT-6 Astra and Claude Fable 5.1. The key is matching model capability to task complexity.</p>
+    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">The most expensive model is rarely the right choice for every task. AI API pricing spans several orders of magnitude — from $0.10/M input models like GPT-6 Luna and Claude Haiku 5.5 to $40/M output tiers on GPT-6.3 Astra and Claude Fable 5.2. The key is matching model capability to task complexity.</p>
     <ul style="font-size:14px;color:#8b949e;line-height:1.85;margin:0 0 14px 20px;">
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Simple classification, routing, and extraction</strong> — Small, fast models (GPT-6 Luna, Claude Haiku 5.5, Gemini Flash-Lite) are sufficient and dramatically cheaper. Running a flagship model on tasks that don't require it wastes 10–50× on costs.</li>
-      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Complex reasoning, coding, and analysis</strong> — This is where flagship models earn their premium. GPT-6 Astra, Claude Opus 5.5, and Gemini 4 Argon significantly outperform cheaper tiers on tasks requiring multi-step reasoning, code generation, and nuanced analysis.</li>
+      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Complex reasoning, coding, and analysis</strong> — This is where flagship models earn their premium. GPT-6.3 Astra, Claude Opus 5.6, and Gemini 4 Carbon significantly outperform cheaper tiers on tasks requiring multi-step reasoning, code generation, and nuanced analysis.</li>
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">High-volume production workloads</strong> — The cheapest model that reliably achieves your quality bar is the correct choice. At scale, the cost difference between models can mean thousands of dollars per month. Always benchmark quality vs. cost before committing to a model for production.</li>
     </ul>
 
     <h3 style="font-size:16px;font-weight:700;color:#cdd9e5;margin:24px 0 10px;">Practical Tips for Reducing AI API Costs</h3>
     <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:12px;">Once you understand how pricing works, several strategies can meaningfully reduce your bill without sacrificing quality:</p>
     <ul style="font-size:14px;color:#8b949e;line-height:1.85;margin:0 0 14px 20px;">
-      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Prompt caching</strong> — Both Anthropic and OpenAI offer prompt caching, where repeated system prompts and context are cached and charged at a significantly reduced rate (typically 50–90% discount on cached tokens). If your system prompt is long and reused across many requests, caching can dramatically cut costs.</li>
+      <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Prompt caching</strong> — Both Anthropic and OpenAI offer prompt caching, where repeated system prompts and context are cached and charged at a significantly reduced rate (typically 90–97% off on current models). If your system prompt is long and reused across many requests, caching can dramatically cut costs.</li>
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Batch processing</strong> — OpenAI's Batch API and Anthropic's Message Batches API offer 50% discounts on requests that don't need real-time responses. If you're running evaluations, offline analysis, or bulk content generation, batch mode cuts your bill in half.</li>
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Trim your context window</strong> — Ruthlessly remove unnecessary context from your prompts. Old conversation turns, repeated instructions, and verbose system prompts all add tokens that cost money on every request.</li>
       <li style="margin-bottom:8px;"><strong style="color:#cdd9e5;">Use structured outputs</strong> — Asking models to respond in JSON with a defined schema reduces output verbosity, which reduces output tokens. A structured response is typically shorter than the equivalent prose response.</li>
@@ -937,9 +942,9 @@
 
   <details class="acc" style="background:#1c2333;border:1px solid #2d3a52;border-radius:12px;padding:24px 44px;margin-bottom:24px;">
     <summary><h2 style="font-size:22px;font-weight:800;color:#e6edf3;margin:0 0 14px;letter-spacing:-0.3px;">AI Model Pricing in 2026: What's Changed</h2></summary>
-    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">AI API pricing has dropped dramatically over the past two years. GPT-4-class capability that cost $30–60 per million tokens in 2023 is now available for $2.50–10 per million tokens in 2026, with smaller distilled models delivering 80–90% of that quality for a fraction of the price. Competition between OpenAI, Anthropic, Google, and Meta has accelerated this deflation — and it shows no signs of stopping.</p>
-    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">The emergence of reasoning models (OpenAI o-series, Claude's extended thinking mode) has added a new pricing dimension: "thinking tokens" used during the model's internal reasoning process before it produces a response. These models are significantly more expensive per request than standard models, but can be dramatically more accurate on complex reasoning tasks — making cost-per-correct-answer the relevant metric rather than cost-per-token.</p>
-    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:0;">Keeping up with model releases and pricing updates across providers is a constant challenge for developers and builders. AIModelCalc is updated regularly to reflect current pricing, so you can always compare models on an apples-to-apples basis. See the <a href="/guides/ai-api-pricing-2026.html" style="color:#3c84ff;text-decoration:none;">2026 AI API pricing guide</a> for the full current GPT-6, Claude 5.5 and Gemini 4 comparison, or the <a href="/guides/cheapest-ai-api.html" style="color:#3c84ff;text-decoration:none;">cheapest AI API comparison</a> for the lowest-cost options.</p>
+    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">AI API pricing has dropped dramatically over the past three years. GPT-4-class capability that cost $30–60 per million tokens in 2023 now costs well under $1 per million input tokens on budget models like GPT-6 Luna, Claude Haiku 5.5 and Qwen3.8-Flash, and the flagships keep getting cheaper too: GPT-6.3 Astra and Claude Fable 5.2 both launched at $8/$40, down from $10/$50 for the models they replaced. Competition between OpenAI, Anthropic and Google, now joined by Chinese providers like DeepSeek and Alibaba's Qwen, keeps pushing prices down.</p>
+    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:14px;">The rise of reasoning models, which now includes nearly every current flagship, has added a new pricing dimension: "thinking tokens" used during the model's internal reasoning process before it produces a response. These models are significantly more expensive per request than standard models, but can be dramatically more accurate on complex reasoning tasks — making cost-per-correct-answer the relevant metric rather than cost-per-token.</p>
+    <p style="font-size:14px;color:#8b949e;line-height:1.85;margin-bottom:0;">Keeping up with model releases and pricing updates across providers is a constant challenge for developers and builders. AIModelCalc is updated regularly to reflect current pricing, so you can always compare models on an apples-to-apples basis. See the <a href="/guides/ai-api-pricing-2026.html" style="color:#3c84ff;text-decoration:none;">2026 AI API pricing guide</a> for the full current GPT-6, Claude 5.6 and Gemini 4 comparison, or the <a href="/guides/cheapest-ai-api.html" style="color:#3c84ff;text-decoration:none;">cheapest AI API comparison</a> for the lowest-cost options.</p>
   </details>
 
 </div>
@@ -949,8 +954,9 @@
   <div style="background:var(--card);border:1px solid var(--border2);border-left:3px solid var(--primary);padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-radius:8px;">
     <div>
       <p style="font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--primary);margin-bottom:8px;font-weight:600;">Sponsored · Privacy & Security</p>
-      <p style="font-size:1rem;font-weight:600;color:var(--text);line-height:1.35;margin-bottom:6px;">Keep your API keys and data private while you build</p>
-      <p style="font-size:0.84rem;color:var(--muted);line-height:1.7;max-width:440px;">NordVPN encrypts your connection so your development traffic, API calls, and sensitive credentials stay protected — whether you're on public Wi-Fi or a shared network.</p>
+      <p style="font-size:1rem;font-weight:600;color:var(--text);line-height:1.35;margin-bottom:6px;">Working from cafés, airports or shared Wi-Fi?</p>
+      <p style="font-size:0.84rem;color:var(--muted);line-height:1.7;max-width:440px;">NordVPN encrypts your whole internet connection on networks you don't control. Your API calls already use HTTPS; a VPN adds a layer of privacy for everything else you do on that network.</p>
+      <p style="font-size:0.72rem;color:var(--muted);line-height:1.6;margin-top:8px;opacity:0.85;">Affiliate link: we may earn a commission if you buy, at no extra cost to you.</p>
     </div>
     <a href="https://www.tkqlhce.com/click-101758675-13914989" target="_blank" rel="noopener sponsored"
        style="flex-shrink:0;display:inline-block;background:var(--primary);color:#fff;padding:13px 24px;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;white-space:nowrap;border-radius:6px;text-decoration:none;">
@@ -980,33 +986,38 @@
 
 <script>
 // ── MODEL DATA ──────────────────────────────────────────────────────────────
-// Pricing verified Nov 2026 against the official OpenAI, Anthropic, Google,
+// Pricing verified Dec 27, 2026 against the official OpenAI, Anthropic, Google,
 // DeepSeek and Alibaba Qwen pricing pages. Standard (lowest-context-tier) rates.
 // Prices are approximate — always confirm on the provider's pricing page.
 const MODELS = [
 /*GEN:models*/
-  { id:'gpt6astra', name:'GPT-6 Astra', provider:'openai', badge:'OpenAI', input:10.00, output:50.00, ctx:'1M', speed:3, best:'Frontier reasoning & agents', tier:'premium' },
-  { id:'gpt61sol', name:'GPT-6.1 Sol', provider:'openai', badge:'OpenAI', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Near-Astra quality, lower cost', tier:'flagship' },
+  { id:'gpt63astra', name:'GPT-6.3 Astra', provider:'openai', badge:'OpenAI', input:8.00, output:40.00, ctx:'1M', speed:3, best:'Frontier reasoning & agents', tier:'premium' },
+  { id:'gpt62sol', name:'GPT-6.2 Sol', provider:'openai', badge:'OpenAI', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Near-Astra quality, lower cost', tier:'flagship' },
   { id:'gpt61terra', name:'GPT-6.1 Terra', provider:'openai', badge:'OpenAI', input:1.00, output:5.00, ctx:'1M', speed:4, best:'Balanced, high-volume work', tier:'mid' },
   { id:'gpt6luna', name:'GPT-6 Luna', provider:'openai', badge:'OpenAI', input:0.10, output:0.50, ctx:'1M', speed:5, best:'Fast, affordable everyday', tier:'budget' },
+  { id:'gpt6astra', name:'GPT-6 Astra (legacy)', provider:'openai', badge:'OpenAI', input:10.00, output:50.00, ctx:'1M', speed:3, best:'Previous flagship', tier:'premium' },
   { id:'gpt4o', name:'GPT-4o (legacy)', provider:'openai', badge:'OpenAI', input:2.50, output:10.00, ctx:'128K', speed:4, best:'Legacy general purpose', tier:'mid' },
   { id:'gpt4omini', name:'GPT-4o mini (legacy)', provider:'openai', badge:'OpenAI', input:0.15, output:0.60, ctx:'128K', speed:5, best:'Legacy budget model', tier:'budget' },
-  { id:'fable51', name:'Claude Fable 5.1', provider:'anthropic', badge:'Anthropic', input:10.00, output:50.00, ctx:'1M', speed:2, best:'Demanding long-horizon reasoning', tier:'premium' },
-  { id:'opus55', name:'Claude Opus 5.5', provider:'anthropic', badge:'Anthropic', input:4.00, output:20.00, ctx:'1M', speed:3, best:'Agentic coding & knowledge work', tier:'premium' },
-  { id:'sonnet55', name:'Claude Sonnet 5.5', provider:'anthropic', badge:'Anthropic', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Coding, analysis, agents', tier:'flagship' },
+  { id:'fable52', name:'Claude Fable 5.2', provider:'anthropic', badge:'Anthropic', input:8.00, output:40.00, ctx:'1M', speed:2, best:'Demanding long-horizon reasoning', tier:'premium' },
+  { id:'opus56', name:'Claude Opus 5.6', provider:'anthropic', badge:'Anthropic', input:4.00, output:20.00, ctx:'1M', speed:3, best:'Agentic coding & knowledge work', tier:'premium' },
+  { id:'sonnet56', name:'Claude Sonnet 5.6', provider:'anthropic', badge:'Anthropic', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Coding, analysis, agents', tier:'flagship' },
   { id:'haiku55', name:'Claude Haiku 5.5', provider:'anthropic', badge:'Anthropic', input:0.10, output:0.50, ctx:'1M', speed:5, best:'High-volume (rate for prompts ≤100K)', tier:'budget' },
-  { id:'opus5', name:'Claude Opus 5 (legacy)', provider:'anthropic', badge:'Anthropic', input:5.00, output:25.00, ctx:'1M', speed:3, best:'Most capable, complex reasoning', tier:'premium' },
-  { id:'sonnet5', name:'Claude Sonnet 5 (legacy)', provider:'anthropic', badge:'Anthropic', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Coding, analysis, agents', tier:'flagship' },
+  { id:'fable51', name:'Claude Fable 5.1 (legacy)', provider:'anthropic', badge:'Anthropic', input:10.00, output:50.00, ctx:'1M', speed:2, best:'Previous top model', tier:'premium' },
+  { id:'opus55', name:'Claude Opus 5.5 (legacy)', provider:'anthropic', badge:'Anthropic', input:4.00, output:20.00, ctx:'1M', speed:3, best:'Previous Opus', tier:'premium' },
+  { id:'sonnet55', name:'Claude Sonnet 5.5 (legacy)', provider:'anthropic', badge:'Anthropic', input:2.00, output:10.00, ctx:'1M', speed:4, best:'Previous Sonnet', tier:'flagship' },
   { id:'haiku45', name:'Claude Haiku 4.5 (legacy)', provider:'anthropic', badge:'Anthropic', input:1.00, output:5.00, ctx:'200K', speed:5, best:'Fast, cost-efficient tasks', tier:'budget' },
-  { id:'gemini4argon', name:'Gemini 4 Argon', provider:'google', badge:'Google', input:2.00, output:10.00, ctx:'1M', speed:3, best:'Flagship reasoning (promo to Nov 30)', tier:'flagship' },
-  { id:'gemini38flash', name:'Gemini 3.8 Flash', provider:'google', badge:'Google', input:0.75, output:3.75, ctx:'1M', speed:5, best:'Fast frontier + grounding', tier:'mid' },
+  { id:'gemini4carbon', name:'Gemini 4 Carbon', provider:'google', badge:'Google', input:4.00, output:20.00, ctx:'1M', speed:3, best:'Google\'s most capable reasoning', tier:'premium' },
+  { id:'gemini4neon', name:'Gemini 4 Neon', provider:'google', badge:'Google', input:3.00, output:15.00, ctx:'1M', speed:4, best:'Frontier quality, faster', tier:'flagship' },
+  { id:'gemini4hydrogen', name:'Gemini 4 Hydrogen', provider:'google', badge:'Google', input:1.50, output:7.50, ctx:'1M', speed:5, best:'Everyday coding & agents', tier:'mid' },
+  { id:'gemini38flash', name:'Gemini 3.8 Flash', provider:'google', badge:'Google', input:1.50, output:7.50, ctx:'1M', speed:5, best:'Agents & long tasks (rate from Jan 1, 2027)', tier:'mid' },
   { id:'gemini31pro', name:'Gemini 3.1 Pro (Preview)', provider:'google', badge:'Google', input:2.00, output:12.00, ctx:'1M', speed:3, best:'Multimodal, agentic, coding', tier:'mid' },
   { id:'gemini35flashlite', name:'Gemini 3.5 Flash-Lite', provider:'google', badge:'Google', input:0.30, output:2.50, ctx:'1M', speed:5, best:'High-volume, low cost', tier:'budget' },
-  { id:'gemini25pro', name:'Gemini 2.5 Pro', provider:'google', badge:'Google', input:1.25, output:10.00, ctx:'1M', speed:3, best:'Reasoning, large context', tier:'mid' },
+  { id:'gemini31flashlite', name:'Gemini 3.1 Flash-Lite', provider:'google', badge:'Google', input:0.25, output:1.50, ctx:'1M', speed:5, best:'Cheapest Gemini text model', tier:'budget' },
   { id:'deepseekflash', name:'DeepSeek Flash (V4.1)', provider:'deepseek', badge:'DeepSeek', input:0.30, output:1.20, ctx:'1M', speed:5, best:'Peak rate; half price off-peak', tier:'budget' },
   { id:'deepseekv4pro', name:'DeepSeek V4 Pro', provider:'deepseek', badge:'DeepSeek', input:1.32, output:3.96, ctx:'1M', speed:3, best:'Peak rate; half price off-peak', tier:'mid' },
-  { id:'qwen38max', name:'Qwen3.8-Max', provider:'qwen', badge:'Qwen', input:2.00, output:6.00, ctx:'1M', speed:3, best:'Alibaba flagship, low output cost', tier:'flagship' },
+  { id:'qwen4max', name:'Qwen4-Max', provider:'qwen', badge:'Qwen', input:1.50, output:4.50, ctx:'1M', speed:3, best:'Alibaba flagship, low output cost', tier:'flagship' },
   { id:'qwen38flash', name:'Qwen3.8-Flash', provider:'qwen', badge:'Qwen', input:0.15, output:0.47, ctx:'1M', speed:5, best:'Very cheap high-volume work', tier:'budget' },
+  { id:'qwen38max', name:'Qwen3.8-Max (legacy)', provider:'qwen', badge:'Qwen', input:2.00, output:6.00, ctx:'1M', speed:3, best:'Previous Qwen flagship', tier:'flagship' },
 /*GEN:/models*/
 ];
 

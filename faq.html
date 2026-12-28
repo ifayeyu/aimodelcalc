@@ -120,7 +120,7 @@
       {
         "@type": "Question",
         "name": "Is AIModelCalc free to use?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free. AIModelCalc is supported by display advertising. You'll never be asked to create an account or pay anything." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free. AIModelCalc is supported by display advertising, a clearly labelled sponsor link, and optional reader tips. You'll never be asked to create an account or pay anything." }
       },
       {
         "@type": "Question",
@@ -135,12 +135,12 @@
       {
         "@type": "Question",
         "name": "Which AI providers and models are covered?",
-        "acceptedAnswer": { "@type": "Answer", "text": "We currently track 22 models across 5 providers: OpenAI (GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Luna, plus legacy GPT-4o and GPT-4o mini), Anthropic (Claude Fable 5.1, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, plus legacy Claude Opus 5, Sonnet 5 and Haiku 4.5), Google (Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Gemini 3.5 Flash-Lite, Gemini 2.5 Pro), DeepSeek (DeepSeek Flash V4.1, DeepSeek V4 Pro) and Alibaba Qwen (Qwen3.8-Max, Qwen3.8-Flash)." }
+        "acceptedAnswer": { "@type": "Answer", "text": "We currently track 27 models across 5 providers: OpenAI (GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, plus legacy GPT-6 Astra, GPT-4o and GPT-4o mini), Anthropic (Claude Fable 5.2, Claude Opus 5.6, Claude Sonnet 5.6, Claude Haiku 5.5, plus legacy Claude Fable 5.1, Opus 5.5, Sonnet 5.5 and Haiku 4.5), Google (Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Gemini 3.5 Flash-Lite, Gemini 3.1 Flash-Lite), DeepSeek (DeepSeek Flash V4.1, DeepSeek V4 Pro) and Alibaba Qwen (Qwen4-Max, Qwen3.8-Flash, plus legacy Qwen3.8-Max)." }
       },
       {
         "@type": "Question",
         "name": "Does the calculator account for cached tokens?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Cost Calculator includes a Cached Input % field. Anthropic applies a 90% discount on cached tokens; OpenAI's prompt caching offers roughly a 50% discount. The calculator uses these rates per provider automatically." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Cost Calculator (Tool 1) has a Cached Input % field. Cached tokens are priced at 10% of each model's normal input rate. Current models actually charge about 2.5–10% for cache reads, so the calculator's estimate is slightly conservative. It doesn't add cache-write charges." }
       },
       {
         "@type": "Question",
@@ -160,7 +160,7 @@
       {
         "@type": "Question",
         "name": "Why are some AI models much more expensive than others?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Premium models like Claude Fable 5.1, Claude Opus 5.5, GPT-6 Astra, and Gemini 4 Argon are designed for complex reasoning tasks and priced accordingly. Smaller models like GPT-6 Luna, Claude Haiku 5.5, and Gemini 3.5 Flash-Lite are optimized for speed and cost at high volume. The best model depends on your quality requirements and budget." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Premium models like Claude Fable 5.2, Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Carbon are designed for complex reasoning tasks and priced accordingly. Smaller models like GPT-6 Luna, Claude Haiku 5.5, and Gemini 3.1 Flash-Lite are optimized for speed and cost at high volume. The best model depends on your quality requirements and budget." }
       },
       {
         "@type": "Question",
@@ -200,7 +200,7 @@
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">Is it free to use? <span class="faq-chevron">▾</span></button>
-      <div class="faq-a"><p>Yes, completely free. AIModelCalc is supported by display advertising. You'll never be asked to create an account or pay anything.</p></div>
+      <div class="faq-a"><p>Yes, completely free. AIModelCalc is supported by display advertising, a clearly labelled sponsor link, and optional reader tips. You'll never be asked to create an account or pay anything.</p></div>
     </div>
 
     <div class="faq-item">
@@ -219,17 +219,17 @@
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">Which providers and models are covered? <span class="faq-chevron">▾</span></button>
-      <div class="faq-a"><p>We currently track 22 models across 5 providers: OpenAI (GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Luna, plus legacy GPT-4o and GPT-4o mini), Anthropic (Claude Fable 5.1, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, plus legacy Claude Opus 5, Sonnet 5 and Haiku 4.5), Google (Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Gemini 3.5 Flash-Lite, Gemini 2.5 Pro), DeepSeek (DeepSeek Flash V4.1, DeepSeek V4 Pro) and Alibaba Qwen (Qwen3.8-Max, Qwen3.8-Flash).</p></div>
+      <div class="faq-a"><p>We currently track 27 models across 5 providers: OpenAI (GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, plus legacy GPT-6 Astra, GPT-4o and GPT-4o mini), Anthropic (Claude Fable 5.2, Claude Opus 5.6, Claude Sonnet 5.6, Claude Haiku 5.5, plus legacy Claude Fable 5.1, Opus 5.5, Sonnet 5.5 and Haiku 4.5), Google (Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Gemini 3.5 Flash-Lite, Gemini 3.1 Flash-Lite), DeepSeek (DeepSeek Flash V4.1, DeepSeek V4 Pro) and Alibaba Qwen (Qwen4-Max, Qwen3.8-Flash, plus legacy Qwen3.8-Max).</p></div>
     </div>
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">How often is pricing updated? <span class="faq-chevron">▾</span></button>
-      <div class="faq-a"><p>We review and update pricing at least monthly, and sooner when major providers announce changes. The last update date is shown in the "Updated — Live pricing" badge at the top of the homepage.</p></div>
+      <div class="faq-a"><p>We review and update pricing at least monthly, and sooner when major providers announce changes. The month of the last full check is shown in the badge at the top of the homepage.</p></div>
     </div>
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">Does the calculator account for cached tokens? <span class="faq-chevron">▾</span></button>
-      <div class="faq-a"><p>Yes. The Cost Calculator (Tool 1) includes a "Cached Input %" field. Cached tokens are discounted significantly from the standard input rate. Anthropic applies a 90% discount; OpenAI's prompt caching offers roughly a 50% discount. The calculator uses these rates per provider.</p></div>
+      <div class="faq-a"><p>Yes. The Cost Calculator (Tool 1) has a Cached Input % field. Cached tokens are priced at 10% of each model's normal input rate. Current models actually charge about 2.5–10% for cache reads, so the calculator's estimate is slightly conservative. It doesn't add cache-write charges.</p></div>
     </div>
   </div>
 
@@ -252,6 +252,11 @@
     </div>
 
     <div class="faq-item">
+      <button class="faq-q" onclick="toggle(this)">What is the Prompt Token Counter (Tool 4)? <span class="faq-chevron">▾</span></button>
+      <div class="faq-a"><p>Tool 4 lets you paste a prompt or document and estimates its characters, words and tokens, then shows what it would cost on every model. You can pick an expected reply length and send the token counts straight to the Cost Calculator. It runs entirely in your browser, and token counts are estimates (usually within 10–20%) because each provider uses its own tokenizer.</p></div>
+    </div>
+
+    <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">What does "context window" mean? <span class="faq-chevron">▾</span></button>
       <div class="faq-a"><p>The context window is the maximum number of tokens a model can process in a single request (prompt + response combined). Larger context windows let you send longer documents or maintain longer conversations without truncation.</p></div>
     </div>
@@ -267,7 +272,7 @@
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">Why are some models much more expensive? <span class="faq-chevron">▾</span></button>
-      <div class="faq-a"><p>Premium models like Claude Fable 5.1, Claude Opus 5.5, GPT-6 Astra, and Gemini 4 Argon are designed for complex reasoning tasks and priced accordingly. Smaller models like GPT-6 Luna, Claude Haiku 5.5, and Gemini 3.5 Flash-Lite are optimized for speed and cost at high volume. The best model depends on your quality requirements and budget.</p></div>
+      <div class="faq-a"><p>Premium models like Claude Fable 5.2, Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Carbon are designed for complex reasoning tasks and priced accordingly. Smaller models like GPT-6 Luna, Claude Haiku 5.5, and Gemini 3.1 Flash-Lite are optimized for speed and cost at high volume. The best model depends on your quality requirements and budget.</p></div>
     </div>
 
     <div class="faq-item">
